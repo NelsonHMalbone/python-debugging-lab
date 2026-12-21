@@ -71,3 +71,9 @@ Each exercise follows this process:
 Become a stronger Python programmer by learning how to identify problems, understand why they happen, and independently develop solutions.
 
 **Practice. Debug. Learn. Improve.**
+
+### Rules
+- Don't ask me for the corrected code upfront.
+- Don't worry about how long it takes.
+- You can ask for hints whenever you get stuck.
+- Explain to me what you changed and why.
