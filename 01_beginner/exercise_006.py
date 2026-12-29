@@ -32,7 +32,7 @@ def check_bonus(performance_score, years_employed):
     else:
         eligible = "No"
 
-    return eligibility
+    return eligible
 
 
 employees = {
@@ -51,4 +51,4 @@ for employee in employees:
 
     bonus = check_bonus(performance, years)
 
-    print(employee, "- Bonus Eligible:", bonus)
+    print(employee, bonus)

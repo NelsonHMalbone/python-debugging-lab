@@ -1,0 +1,4 @@
+Laptop,2,899.99
+Keyboard,5,49.99
+Mouse,10,24.99
+Monitor,3,199.99
